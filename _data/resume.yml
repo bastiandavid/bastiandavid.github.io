@@ -1,104 +1,100 @@
-# If you have a `resume.json` file, copy it into `_data` and delete this file.
-# If you don't have a JSON Resume you can just edit this YAML file instead.
-# See also: <https://jsonresume.org/>.
 basics:
   name: "Bastian David"
-  label: "Data Scientist & AI Researcher & Computational Neuroscientist "
+  label: "Engineering Manager at DeepL · Data Scientist & AI Engineer · Computational Neuroscientist"
   picture: "/assets/img/headshot.jpg"
   email: "bastian.david@outlook.de"
-  website: "https://bastiandavid.com"
-  # summary: >
-  #   Richard hails from Tulsa.
-  #   He has earned degrees from the University of Oklahoma and Stanford. (Go Sooners and Cardinals!)
-  #   Before starting Pied Piper, he worked for Hooli as a part time software developer.
-  #   While his work focuses on applied information theory,
-  #   mostly optimizing lossless compression schema of both the length-limited and adaptive variants,
-  #   his non-work interests range widely,
-  #   everything from quantum computing to chaos theory.
-  #   He could tell you about it, but THAT would NOT be a “length-limited” conversation!
-  #   Open `_data/resume.yml` to edit this text.
+  website: "https://www.bastiandavid.com"
   location:
-    address: ""
-    postalCode: ""
-    city: "Bonn"
+    city: "Dülmen"
     countryCode: "DE"
-    region: "North-Rhine Westphalia"
+    region: "North Rhine-Westphalia"
   profiles:
-    - network: "Twitter"
-      username: "BastianDavid90"
-      url: ""
-    - network: "GitHub"
-      username: "bastiandavid"
-      url: ""
     - network: "LinkedIn"
       username: "Bastian David"
       url: "https://www.linkedin.com/in/bastian-david/"
+    - network: "GitHub"
+      username: "bastiandavid"
+      url: "https://github.com/bastiandavid"
+    - network: "ORCID"
+      username: "0000-0002-0146-0629"
+      url: "https://orcid.org/0000-0002-0146-0629"
 work:
+  - company: "DeepL"
+    position: "Engineering Manager – Data Engineering"
+    website: "https://www.deepl.com/"
+    startDate: "Dec 2025"
+    endDate: ""
+    highlights:
+      - "Lead and coach a team of software engineers, data scientists, and analysts who build data infrastructure and marketing technology."
+      - "Set technical priorities with Product, Marketing, and Sales for marketing measurement, customer data integration, consent management, and predictive lead scoring."
+      - "Explore agentic coding and harness engineering by giving coding agents project context, tools, and automated checks to verify their changes."
+  - company: "DeepL"
+    position: "Senior Data Scientist – Product Data & Experimentation"
+    website: "https://www.deepl.com/"
+    startDate: "Dec 2022"
+    endDate: "Dec 2025"
+    highlights:
+      - "Served as tech lead for Product Data within Data Engineering (2024–2025), coordinating technical decisions across teams before moving to Data Foundations."
+      - "Led the design and rollout of a shared product metrics framework and semantic layer so teams could use consistent definitions in dashboards and experiments."
+      - "Built and validated metric pipelines with dbt and ClickHouse, assessed the impact of definition changes, and coordinated historical data updates."
+      - "Co-developed DeepL’s internal A/B testing and feature rollout platform, from statistical methods and data pipelines to Go services and a TypeScript frontend."
+      - "Taught workshops and wrote guidance on experimental design, metric selection, and interpreting results."
+  - company: "Bastian David"
+    position: "Independent AI & Data Science Instructor"
+    startDate: "2024"
+    independent: true
+    yearOnly: true
+    endDate: ""
+    highlights:
+      - "Design and teach hands-on workshops on generative AI and data science for professionals from a range of backgrounds."
+      - "Develop exercises in AI-assisted data analysis, with a focus on understanding assumptions and checking results."
   - company: "SPITCH GmbH"
     position: "Head of Data"
-    website: "https://www.spitch.live/"
     startDate: "Nov 2021"
-    endDate: ""
-    # summary: >
-    #   Pied Piper is a multi-platform technology based on a proprietary universal compression algorithm that has
-    #   consistently fielded high Weisman Scores™ that are not merely competitive,
-    #   but approach the theoretical limit of lossless compression.
+    endDate: "Dec 2022"
     highlights:
-      - "restructuring of the user data infrastructure"
-      - "building scalable ETL pipelines and data platforms from scratch"
-      - "development and management of a company-wide BI platform"
-      - "leading a mixed team of Data Scientists and Engineers"
+      - "Built and led a team of data scientists and engineers."
+      - "Designed and built the company’s data platform, from user event pipelines to a shared business intelligence system for product and business teams."
   - company: "SPITCH GmbH"
     position: "Data Scientist"
-    website: "https://www.spitch.live/"
     startDate: "Jul 2021"
     endDate: "Nov 2021"
-    # summary: >
-    #   Pied Piper is a multi-platform technology based on a proprietary universal compression algorithm that has
-    #   consistently fielded high Weisman Scores™ that are not merely competitive,
-    #   but approach the theoretical limit of lossless compression.
     highlights:
-      - "acquiring and analyzing user telemetry data"
-      - "CLTV analyses"
-      - "developing automization solutions across business units"
-      - "establishment and analysis of user-based KPIs"
-      - "ML-based fraud detection"
-      - "predictive modelling of player metrics"
-  - company: "University Hospital Bonn - Department of Epileptology / Translational Neuroimaging"
-    position: "Research Scientist"
-    website: "https://www.translationalneuroimaging.de/bonn"
+      - "Analyzed product usage, customer lifetime value, and business performance."
+      - "Developed models for fraud detection and predicting football player performance."
+  - company: "University Hospital Bonn, Department of Epileptology"
+    position: "AI Research Scientist"
+    website: "https://www.translationalneuroimaging.de/"
     startDate: "Mar 2016"
     endDate: "Jul 2021"
-    #summary:
     highlights:
-       - ">20 peer-reviewed publications"
-       - "lesion detection algorithm used in >60 epilepsy centers worldwide"
-       - "received awards and scholarships amounting to >100,000 Euro"
+      - "Developed machine learning methods for detecting epileptogenic lesions in MRI scans. The resulting software has been used in more than 60 epilepsy centers worldwide."
+      - "Coordinated international research collaborations, supervised junior researchers, and taught AI and medical image processing."
+      - "Co-authored more than 20 peer-reviewed articles and received over €100,000 in research awards and scholarships."
   - company: "KAUST (King Abdullah University of Science and Technology) / Visual Computing Center"
     position: "Visiting Researcher"
-    website: "https://computationalsciences.org/index.html"
+    website: "https://www.kaust.edu.sa/"
     startDate: "Feb 2019"
     endDate: "Jul 2019"
-      #summary:
-    highlights:
-        - "Algorithmic optimization and artificial intelligence research"
+      highlights:
+        - "Studied optimization methods and generative models for medical image analysis."
   - company: "University Hospital Bonn / Clinical Neuroimaging"
     position: "Assistant Research Analyst"
     website: "https://www.ukbonn.de/epileptologie/"
     startDate: "Dec 2015"
     endDate: "Mar 2016"
     highlights:
-        - "ML-based abnormality detection"
-  - company: "University of Maastricht / Cognitive Neuroscience Dept."
+        - "Applied machine learning to detect abnormalities in brain images."
+  - company: "Maastricht University, Department of Cognitive Neuroscience"
     position: "Visiting Researcher"
     website: "https://www.maastrichtuniversity.nl/"
     startDate: "Jan 2015"
     endDate: "Apr 2015"
     highlights:
         - "Non-invasive brain stimulation research"
-  - company: "LaTrobe University / Biochemistry Dept."
+  - company: "La Trobe University, Department of Biochemistry"
     position: "Visiting Researcher"
-    website: "https://www.latrobe.edu.au/biochemistry-and-chemistry"
+    website: "https://www.latrobe.edu.au/"
     startDate: "Jul 2012"
     endDate: "Oct 2012"
     highlights:
@@ -111,77 +107,49 @@ work:
     highlights:
         - "Brain-Computer-Interface development"
 volunteer:
-  - organization: "Casa Hogar e.V."
-    position: "Web-Admin"
-    website: "https://www.casa-hogar.de/en/en-home"
+  - organization: "CASA HOGAR Deutschland e.V."
+    position: "Web and IT Administrator"
+    website: "https://www.casa-hogar.de/"
     startDate: "Jun 2015"
-    endDate: ""
-    #summary: "CASA HOGAR wants to provide a home for young girls in the Colombian region Chocó where they are protected from exploitation and prostitution and where they can feel safe. We want to provide a place where they can experience positive support and empowerment, where they can study in peace and receive a diploma that qualifies them for university education."
-    # highlights:
-    #   - "Awarded 'Teacher of the Month'"
+    endDate: "Jun 2021"
+    highlights:
+      - "Maintained the organization’s website and analyzed donation data to inform fundraising."
 education:
   - institution: "University of Bonn"
-    area: "Neuroscience"
-    studyType: "Ph.D."
+    area: "Computational Neuroscience"
+    studyType: "PhD"
     startDate: "Apr 2016"
-    endDate: "Nov 2020"
-    gpa: "0.0 (Summa cum laude)"
-    # courses:
-    #   - "DB1101 - Basic SQL"
-    #   - "CS2011 - Java Introduction"
-  # - institution: "University of Bonn"
-  #   area: "Computer Science"
-  #   studyType: "M.Sc."
-  #   startDate: "Oct 2017"
-  #   endDate: ""
-  #   gpa: "n/A yet"
-    # courses:
-    #   - "DB1101 - Basic SQL"
-    #   - "CS2011 - Java Introduction"
-  - institution: "University of Bonn"
-    area: "Computer Science"
-    studyType: "M.Sc."
-    startDate: "Oct 2018"
-    endDate: ""
-    gpa: "n/A yet"
+    endDate: "Nov 2021"
+    gpa: "summa cum laude"
   - institution: "University of Bonn"
     area: "Neuroscience"
     studyType: "M.Sc."
     startDate: "Oct 2013"
     endDate: "Dec 2015"
-    gpa: "1.3 (Excellent)"
-    # courses:
-    #   - "DB1101 - Basic SQL"
-    #   - "CS2011 - Java Introduction"
+    gpa: "1.3"
   - institution: "University of Osnabrück"
     area: "Cognitive Science"
     studyType: "B.Sc."
     startDate: "Oct 2009"
     endDate: "Sep 2013"
-    gpa: "2.0 (Very good)"
-    courses:
-      - "Module 1 - Computer Science"
-      - "Module 2 - Artificial Intelligence"
-      - "Module 3 - Neuroinformatics"
-      - "Module 4 - Computational Linguistics"
-      - "Module 5 - Neuroscience"
+    gpa: "2.0"
 awards:
   - title: "Influential Scientist in Epileptology"
     date: "Mar 2021"
     awarder: "\"Lexikon der Epileptologie\" - Guenther Kraemer - Hippokampus Verlag"
-    summary: "Entry in the [German Lexicon of Epileptology](https://www.google.com/search?q=ISBN+978-3-936817-86-7&oq=ISBN+978-3-936817-86-7&aqs=chrome..69i57.46357j0j7&sourceid=chrome&ie=UTF-8) as influential scientist in the field"
+    summary: "Recognized for contributions to epilepsy research."
   - title: "Bursary Award"
     date: "Feb 2020"
     awarder: "International League Against Epilepsy"
-    summary: "Award for topmost ranked abstracts on the European Congress on Epileptology 2020"
+    summary: "Recognized for a top-ranked abstract at the 2020 European Congress of Epileptology."
   - title: "Merit Abstract Award"
     date: "Jun 2019"
     awarder: "Organization for Human Brain Mapping"
-    summary: "[Award](https://twitter.com/OHBM_Trainees/status/1131611061705162754) for topmost abstract peer-review scores (top 15 of >3600 abstract submissions)."
+    summary: "Ranked among the top 15 of more than 3,600 abstract submissions."
   - title: "BrainArt Award"
     date: "Apr 2019"
     awarder: "Bonn Brain Meeting"
-    summary: "Artwork title: [The treachery of silicon.](https://bonnbrain.de/2019/06/18/the-treachery-of-silicon/)"
+    summary: "The Treachery of Silicon"
   - title: "Excellence Scholarship"
     date: "Sep 2018"
     awarder: "International Federation of Clinical Neurophysiology"
@@ -193,7 +161,7 @@ awards:
   - title: "Excellence Scholarship"
     date: "May 2016"
     awarder: "Studienstiftung des Deutschen Volkes"
-    summary: "German federal government scholarship for academic excelence. - DECLINED"
+    summary: "German federal government scholarship for academic excellence (declined)."
   - title: "Excellence Scholarship"
     date: "Mar 2016"
     awarder: "Cusanuswerk"
@@ -206,15 +174,11 @@ publications:
   - name: "\"A deep generative modelling approach to detect epileptogenic lesions\""
     publisher: "Neuromatch Conference"
     releaseDate: "Oct 2020"
-    website: "https://www.youtube.com/watch?v=l5bE3g4Pp5s&ab_channel=NeuromatchConference"
-  - name: "\"A deep generative modelling approach to detect cortical dysplasia\""
-    publisher: "European Congress of Epileptology (postponed due to COVID19)"
-    releaseDate: "Jul 2020"
-    website: ""
+    website: "https://www.youtube.com/watch?v=l5bE3g4Pp5s"
   - name: "\"Artificial Intelligence in the Image Analysis of Focal Cortical Dysplasia\" (German)"
     publisher: "neuroRAD"
     releaseDate: "Oct 2019"
-    website: "https://dgnr.conference2web.com/#!resources/ai-in-der-bildanalyse-von-fcd"
+    website: ""
   - name: "\"Artificial Intelligence in Epilepsy Imaging\""
     publisher: "Summer School on Imaging in Epilepsy, Epilepsy Surgery and Epilepsy Research"
     releaseDate: "Aug 2019"
@@ -222,31 +186,26 @@ publications:
   - name: "\"Conditional generative adversarial networks support the detection of focal cortical dysplasias\""
     publisher: "Organization for Human Brain Mapping - Annual Meeting"
     releaseDate: "Jun 2019"
-    website: "https://www.pathlms.com/ohbm/courses/12238/sections/15845/video_presentations/137946"
+    website: "https://www.humanbrainmapping.org/files/2019/OHBM%202019%20Program.pdf#page=55"
   - name: "\"Quantitative MRI following ictal infusion of gadolinium-based contrast substance to identify epileptogenic networks\""
     publisher: "Congress of the German Society for Neurology"
     releaseDate: "Sep 2017"
     website: ""
 skills:
-  - name: "Python"
-    level: "Master"
-    keywords:
-      - "TensorFlow"
-      - "PyTorch"
-      - "scikit-learn"
-      - "pandas"
-      - "numpy"
-  - name: "SQL"
-    level: "Master"
-  - name: "MATLAB"
-    level: "Master"
-  - name: "Java"
-    level: "Intermediate"
-  - name: "C/C++"
-    level: "Intermediate"
-  - name: "LaTeX"
-    level: "Beginner"
-
+  - name: "Engineering Leadership"
+    keywords: ["People management", "Technical leadership", "Engineering strategy", "Team development", "Stakeholder management"]
+  - name: "AI Engineering"
+    keywords: ["LLM applications", "AI agents", "Agentic coding", "Harness engineering", "Context engineering", "AI evaluation"]
+  - name: "Data Science"
+    keywords: ["Machine learning", "Deep learning", "Experimentation", "Statistical modeling", "Predictive analytics", "Computer vision"]
+  - name: "Data Engineering"
+    keywords: ["Data architecture", "Data modeling", "Semantic layers", "Metrics frameworks", "Data quality", "ETL/ELT"]
+  - name: "Data Platforms & Tools"
+    keywords: ["Databricks", "ClickHouse", "dbt", "Airflow", "BigQuery", "PostgreSQL", "DataHub", "Metabase", "Statsig"]
+  - name: "Software Engineering"
+    keywords: ["Python", "SQL", "Go", "TypeScript", "React", "Git"]
+  - name: "Infrastructure & DevOps"
+    keywords: ["GCP", "Docker", "Kubernetes", "CI/CD", "Prometheus", "Grafana"]
 languages:
   - language: "German"
     fluency: "Native speaker"
@@ -257,8 +216,3 @@ languages:
 interests:
   - name: "Drums"
   - name: "Football"
-references:
-  - name: "Erlich Bachman"
-    reference: >
-      It is my pleasure to recommend Richard, his performance working as a consultant for Main St.
-      Company proved that he will be a valuable addition to any company.
