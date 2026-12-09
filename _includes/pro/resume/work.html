@@ -14,7 +14,11 @@
       >
       {% if work.startDate.size > 0 %}
         <p class="faded">
-          {% include components/from-to.html from=work.startDate to=work.endDate format=from_to_format %}
+          {% if work.yearOnly %}
+            <time datetime="{{ work.startDate }}">{{ work.startDate }}</time> – <em>present</em>
+          {% else %}
+            {% include components/from-to.html from=work.startDate to=work.endDate format=from_to_format %}
+          {% endif %}
         </p>
       {% endif %}
       <h3 class="h4 faded">
@@ -22,11 +26,13 @@
         {% capture position %}<span class="bc">{{ work.position }}</span>{% endcapture %}
         {% capture company_class %}{% if work.endDate.size > 0 %}{% else %}org p-org h-card{% endif %}{% endcapture %}
         {% capture company %}{% include components/link.html title=work.company href=work.website class=company_class span_class="bc" property="sameAs" %}{% endcapture %}
+        {% if work.independent %}{{ position }}{% else %}
         {{ strings.resume.work_title
           | default:"<!--position--> at <!--company-->"
           | replace:"<!--position-->", position
           | replace:"<!--company-->", company
         }}
+        {% endif %}
       </h3>
     </header>
 
