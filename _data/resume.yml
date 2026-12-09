@@ -76,8 +76,8 @@ work:
     website: "https://www.kaust.edu.sa/"
     startDate: "Feb 2019"
     endDate: "Jul 2019"
-      highlights:
-        - "Studied optimization methods and generative models for medical image analysis."
+    highlights:
+      - "Studied optimization methods and generative models for medical image analysis."
   - company: "University Hospital Bonn / Clinical Neuroimaging"
     position: "Assistant Research Analyst"
     website: "https://www.ukbonn.de/epileptologie/"
